@@ -25,7 +25,7 @@ RUN ./configure \
 
 # Build the lyrebird binary (cross-compiling)
 FROM --platform=$BUILDPLATFORM golang:1.27-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS lyrebird-builder
-ARG LYREBIRD_VERSION="0.8.1"
+ARG LYREBIRD_VERSION=0.10.2
 
 WORKDIR /lyrebird
 RUN apk add --update --no-cache git && \
